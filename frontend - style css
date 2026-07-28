@@ -1,0 +1,77 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body {
+  background: #f4f6f8;
+  margin: 0;
+  padding: 30px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+h1 { text-align: center; color: #2c3e50; }
+
+#receiptForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+#receiptForm input, #receiptForm select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+#receiptForm button {
+  grid-column: span 4;
+  background: #2c7be5;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#receiptForm button:hover { background: #1a5dc7; }
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.controls input, .controls select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  flex: 1;
+}
+
+.summary {
+  background: #eef4ff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #1a5dc7;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th, td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+th { background: #f0f2f5; }
+button.deleteBtn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button.deleteBtn:hover { background: #c0392b; }
+
