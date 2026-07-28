@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Smart Receipt Organizer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧾 Smart Receipt Organizer</h1>
+
+    <form id="receiptForm">
+      <input type="text" id="store" placeholder="Store name" required />
+      <input type="number" id="amount" placeholder="Amount" step="0.01" required />
+      <input type="date" id="date" required />
+      <select id="category">
+        <option>Groceries</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Utilities</option>
+        <option>Other</option>
+      </select>
+      <input type="text" id="notes" placeholder="Notes (optional)" />
+      <button type="submit">Add Receipt</button>
+    </form>
+
+    <div class="controls">
+      <input type="text" id="searchBox" placeholder="Search by store..." />
+      <select id="filterCategory">
+        <option value="">All Categories</option>
+        <option>Groceries</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Utilities</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div id="summary" class="summary"></div>
+
+    <table id="receiptTable">
+      <thead>
+        <tr>
+          <th>Store</th>
+          <th>Amount</th>
+          <th>Date</th>
+          <th>Category</th>
+          <th>Notes</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="receiptBody"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
